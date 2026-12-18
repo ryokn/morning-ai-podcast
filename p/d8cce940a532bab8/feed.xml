@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>毎朝のテック＆AIトレンド</title>
+    <link>https://ryokn.github.io/morning-ai-podcast/</link>
+    <atom:link href="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>毎朝のテック＆AIトレンドダイジェストを2人の掛け合いでお届けする個人用ポッドキャスト。</description>
+    <language>ja</language>
+    <lastBuildDate>Sat, 19 Dec 2026 06:48:30 +0900</lastBuildDate>
+    <itunes:author>Morning AI Podcast</itunes:author>
+    <itunes:owner><itunes:name>Morning AI Podcast</itunes:name></itunes:owner>
+    <itunes:image href="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/cover.png"/>
+    <image><url>https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/cover.png</url><title>毎朝のテック＆AIトレンド</title><link>https://ryokn.github.io/morning-ai-podcast/</link></image>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>yes</itunes:block>
+    <podcast:locked>yes</podcast:locked>
+    <item>
+      <title>12/19 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/19のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:13 Gemini Helium
+01:00 GPT-Live-1.2
+01:40 Claude Conjectures
+02:26 FlashProve
+03:03 SuperSONIC
+03:44 Muse Glimmer 1.5
+04:21 日本のAI界隈
+05:10 人気スキルの検証
+06:03 image-to-live2d
+06:49 エンディング]]></description>
+      <itunes:summary><![CDATA[12/19のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:13 Gemini Helium
+01:00 GPT-Live-1.2
+01:40 Claude Conjectures
+02:26 FlashProve
+03:03 SuperSONIC
+03:44 Muse Glimmer 1.5
+04:21 日本のAI界隈
+05:10 人気スキルの検証
+06:03 image-to-live2d
+06:49 エンディング]]></itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 06:48:30 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-19.mp3" length="6897068" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-19</guid>
+      <itunes:duration>07:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/18 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/18のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:13 Inkling Interaction
+00:59 Mistral の新オープンモデル
+01:44 OpenSSL の形式検証
+02:38 Claude for Outlook
+03:22 Google と FTC の和解
+04:09 Google の計算資源と体制
+04:57 日本のAI界隈
+05:41 Cloudflare MCP
+06:15 デジタル庁のガイドブック
+06:58 エンディング]]></description>
+      <itunes:summary><![CDATA[12/18のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:13 Inkling Interaction
+00:59 Mistral の新オープンモデル
+01:44 OpenSSL の形式検証
+02:38 Claude for Outlook
+03:22 Google と FTC の和解
+04:09 Google の計算資源と体制
+04:57 日本のAI界隈
+05:41 Cloudflare MCP
+06:15 デジタル庁のガイドブック
+06:58 エンディング]]></itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 06:36:31 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-18.mp3" length="7073708" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-18</guid>
+      <itunes:duration>07:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/17 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/17のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:12 メイン
+00:58 AIと数学
+01:43 エージェントの大規模運用
+02:35 判断専用モデル
+03:17 オープンモデル
+03:47 音声モデル
+04:15 買収
+04:39 日本のAI界隈
+05:16 GeminiのMac操作
+05:39 デザイン
+06:36 エンディング]]></description>
+      <itunes:summary><![CDATA[12/17のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:12 メイン
+00:58 AIと数学
+01:43 エージェントの大規模運用
+02:35 判断専用モデル
+03:17 オープンモデル
+03:47 音声モデル
+04:15 買収
+04:39 日本のAI界隈
+05:16 GeminiのMac操作
+05:39 デザイン
+06:36 エンディング]]></itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 06:36:36 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-17.mp3" length="6456620" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-17</guid>
+      <itunes:duration>06:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/16 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/16のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:10 メイン
+01:36 日本のAI界隈]]></description>
+      <itunes:summary><![CDATA[12/16のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:10 メイン
+01:36 日本のAI界隈]]></itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 06:30:27 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-16.mp3" length="2050220" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-16</guid>
+      <itunes:duration>02:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/15 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/15のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:09 メイン
+01:33 日本のAI界隈]]></description>
+      <itunes:summary><![CDATA[12/15のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:09 メイン
+01:33 日本のAI界隈]]></itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 06:33:48 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-15.mp3" length="2084780" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-15</guid>
+      <itunes:duration>02:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/14 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/14のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:17 AIエージェント
+01:12 モデルと標準
+01:31 業界動向
+02:10 日本のAI界隈
+02:54 エンディング]]></description>
+      <itunes:summary><![CDATA[12/14のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:17 AIエージェント
+01:12 モデルと標準
+01:31 業界動向
+02:10 日本のAI界隈
+02:54 エンディング]]></itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 06:36:01 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-14.mp3" length="2815532" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-14</guid>
+      <itunes:duration>02:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/13 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/13のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:54 エージェント
+01:06 その他
+01:20 日本のAI界隈]]></description>
+      <itunes:summary><![CDATA[12/13のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:54 エージェント
+01:06 その他
+01:20 日本のAI界隈]]></itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 06:32:02 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-13.mp3" length="1561004" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-13</guid>
+      <itunes:duration>01:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/12 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/12のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:09 Claude Duet
+00:35 エージェント設計
+01:02 アルトマン発言
+01:14 EUのAI雇用規制
+01:27 ハード・ロボティクス
+01:40 開発ツール
+01:51 日本のAI界隈
+02:15 クロージング]]></description>
+      <itunes:summary><![CDATA[12/12のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:09 Claude Duet
+00:35 エージェント設計
+01:02 アルトマン発言
+01:14 EUのAI雇用規制
+01:27 ハード・ロボティクス
+01:40 開発ツール
+01:51 日本のAI界隈
+02:15 クロージング]]></itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 06:35:16 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-12.mp3" length="2237996" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-12</guid>
+      <itunes:duration>02:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/11 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/11のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:10 エージェントのハーネス
+00:26 マルチエージェントの研究
+00:41 AIと数学
+00:56 グーグルの動き
+01:10 ハードウェアとロボティクス
+01:25 AIと書くこと
+01:37 日本のAI界隈]]></description>
+      <itunes:summary><![CDATA[12/11のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:10 エージェントのハーネス
+00:26 マルチエージェントの研究
+00:41 AIと数学
+00:56 グーグルの動き
+01:10 ハードウェアとロボティクス
+01:25 AIと書くこと
+01:37 日本のAI界隈]]></itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 06:39:51 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-11.mp3" length="2028716" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-11</guid>
+      <itunes:duration>02:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/10 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/10のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング]]></description>
+      <itunes:summary><![CDATA[12/10のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング]]></itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 06:31:58 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-10.mp3" length="1941164" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-10</guid>
+      <itunes:duration>02:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/9 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/9のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:20 エーアイと数学
+01:18 準惑星の候補
+02:15 クロードとクイックブックス
+02:54 ミューズ・エンバー一点一
+03:44 フリーハンド
+04:37 暗号と利用規約
+05:17 日本のエーアイ界隈]]></description>
+      <itunes:summary><![CDATA[12/9のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:20 エーアイと数学
+01:18 準惑星の候補
+02:15 クロードとクイックブックス
+02:54 ミューズ・エンバー一点一
+03:44 フリーハンド
+04:37 暗号と利用規約
+05:17 日本のエーアイ界隈]]></itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 06:44:01 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-09.mp3" length="6323756" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-09</guid>
+      <itunes:duration>06:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/8 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/8のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:17 暗号とNSA
+01:14 Ling-3.2-flash
+01:53 AIと数学
+02:51 クロードの挙動
+03:45 DatologyAI
+04:12 ロボット
+04:42 エージェント決済
+05:14 日本のAI界隈]]></description>
+      <itunes:summary><![CDATA[12/8のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:17 暗号とNSA
+01:14 Ling-3.2-flash
+01:53 AIと数学
+02:51 クロードの挙動
+03:45 DatologyAI
+04:12 ロボット
+04:42 エージェント決済
+05:14 日本のAI界隈]]></itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 06:36:02 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-08.mp3" length="6559148" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-08</guid>
+      <itunes:duration>06:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/7 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/7のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:13 オープンAI
+00:40 AIコーディング
+01:09 モデル比較
+01:31 セキュリティ
+01:50 アップル
+02:02 インフラ
+02:20 日本のAI界隈]]></description>
+      <itunes:summary><![CDATA[12/7のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:13 オープンAI
+00:40 AIコーディング
+01:09 モデル比較
+01:31 セキュリティ
+01:50 アップル
+02:02 インフラ
+02:20 日本のAI界隈]]></itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 06:34:02 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-07.mp3" length="2933420" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-07</guid>
+      <itunes:duration>03:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>12/6 テック＆AIトレンドダイジェスト</title>
+      <description><![CDATA[12/6のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:08 モデル更新
+00:25 コーディングエージェント
+00:52 ビジネス
+01:16 ハードとロボット
+01:37 日本のAI界隈]]></description>
+      <itunes:summary><![CDATA[12/6のテック＆AIダイジェストのポッドキャスト版です。
+
+チャプター
+00:00 オープニング
+00:08 モデル更新
+00:25 コーディングエージェント
+00:52 ビジネス
+01:16 ハードとロボット
+01:37 日本のAI界隈]]></itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 06:40:05 +0900</pubDate>
+      <enclosure url="https://ryokn.github.io/morning-ai-podcast/p/d8cce940a532bab8/episodes/2026-12-06.mp3" length="1924268" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-ai-podcast-2026-12-06</guid>
+      <itunes:duration>02:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
